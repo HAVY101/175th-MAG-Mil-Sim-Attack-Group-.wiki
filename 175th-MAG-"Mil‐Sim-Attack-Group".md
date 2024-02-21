@@ -1,3 +1,5 @@
+![](https://i.postimg.cc/bJtQqxLS/new-discord.png)
+
 175th MAG
 
 We are a growing DCS World Squadron with some really experienced guys in the cockpit and new pilots as well. Our current members range from people with former US Military and US Air Force experience to your average Joe. Don't let intimidation of Multiplayer hold you back, I promise you, you are going to love it!! lol
