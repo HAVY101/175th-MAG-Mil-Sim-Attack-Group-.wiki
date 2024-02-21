@@ -1,4 +1,4 @@
-Welcome to the 175th-MAG-Mil-Sim-Attack-Group- wiki!
+**Welcome to the 175th-MAG-Mil-Sim-Attack-Group- wiki!**
 ![](https://i.postimg.cc/bJtQqxLS/new-discord.png)
 
 175th MAG
